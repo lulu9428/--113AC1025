@@ -1,9 +1,27 @@
-* {
-    background-color: #EDF2C5;
-}
 body {
+    background-color: #EDF2C5;
+    margin: 0 auto;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.page {
     max-width: 1200px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 auto;
+}
+footer {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 12px;
+    line-height: 150%;
+    background-color: #778A50;
+    color: #F7FBDA;
+    text-align: center;
+    padding: 16px 0;
+    margin: 0;
+    margin-top: auto;
 }
 h1 {
     font-family: 'Noto Sans', sans-serif;
@@ -15,8 +33,9 @@ h1 {
     font-weight: 800;
 }
 
-nav ul { 
+nav ul {
     display: flex;
+    white-space: nowrap;
     padding: 16px 0;
     margin: 0;
     align-items: center;
@@ -24,23 +43,90 @@ nav ul {
     height: 100%;
     background-color: #778A50;
     list-style: none;
-    justify-content: flex-start;
     gap: 50px;
     margin-bottom: 15px;
+    overflow: hidden;
+    border-radius: 3px;
+    align-items: center;
+    justify-content: flex-start;
 }
+
 nav li {
     color: #EDF2C5;
     font-size: 16px;
-    line-height: normal;
+    line-height: 150%;
     margin: 0px 30px;
-    background-color: #778A50;
     font-weight: bold;
     font-family: 'Noto Sans', sans-serif;
 }
+
 .pumpkin {
-    max-width: 100%;
     width: 100%;
     height: auto;
     object-fit: cover;
     margin: 0;
+    margin-bottom: 15px;
+}
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    margin-bottom: 15px;
+}
+.left {
+    flex: 1;
+}
+.right {
+    flex: 1;
+    text-align: left;
+}
+.left h4 {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 16px;
+    background-color: #778A50;
+    color: #EDF2C5;
+    padding: 16px 30px;
+    margin: 0px;
+    line-height: 150%;
+    font-weight: bold;
+    border-radius: 3px;
+    margin-bottom: 15px;
+}
+.bottom-img{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+.bottom-img img{
+    width: 70%;
+}
+.right h4 {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 16px;
+    background-color: #778A50;
+    color: #EDF2C5;
+    padding: 16px 30px;
+    margin: 0px;
+    line-height: 150%;
+    font-weight: bold;
+    border-radius: 3px;
+    margin-bottom: 15px;
+}
+.bottom-text {
+    background-color: #F7FBDA;
+    padding: 8px 0;
+}
+p {
+    color: #7D7D7D;
+    line-height: normal;
+    margin: 8px 16px;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 14px;
+}
+hr {
+    border: none;
+    border-top: 2px solid #7D7D7D;
+    width: 95%;
+    margin: 8px 0;
+    justify-self: center;
 }
